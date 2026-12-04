@@ -1,0 +1,66 @@
+{
+ "id": "w255",
+ "repo": "hosokobeisaigyosho",
+ "repository": "https://github.com/boku-kai/hosokobeisaigyosho",
+ "title": "倣蘇黄米蔡行書",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Dong_Qichang_%E8%91%A3%E5%85%B6%E6%98%8C_-_Calligraphy_in_the_Styles_of_the_Four_Song_Masters_(Fang_Su_Huang_Mi_Cai_xingshu_%E4%BB%BF%E8%98%87%E9%BB%83%E7%B1%B3%E8%94%A1%E8%A1%8C%E6%9B%B8)_-_1998-114_-_Princeton_University_Art_Museum.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dong_Qichang_%E8%91%A3%E5%85%B6%E6%98%8C_-_Calligraphy_in_the_Styles_of_the_Four_Song_Masters_%28Fang_Su_Huang_Mi_Cai_xingshu_%E4%BB%BF%E8%98%87%E9%BB%83%E7%B1%B3%E8%94%A1%E8%A1%8C%E6%9B%B8%29_-_1998-114_-_Princeton_University_Art_Museum.jpg",
+   "width": 2000,
+   "height": 1055,
+   "license": "Public domain",
+   "artist": "Dong Qichang",
+   "credit": "Princeton Art Museum",
+   "description": "",
+   "date": ""
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w255",
+   "title": "倣蘇黄米蔡行書 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Dong_Qichang_%E8%91%A3%E5%85%B6%E6%98%8C_-_Calligraphy_in_the_Styles_of_the_Four_Song_Masters_(Fang_Su_Huang_Mi_Cai_xingshu_%E4%BB%BF%E8%98%87%E9%BB%83%E7%B1%B3%E8%94%A1%E8%A1%8C%E6%9B%B8)_-_1998-114_-_Princeton_University_Art_Museum.jpg",
+   "credit": "Wikimedia Commons 「Dong Qichang 董其昌 - Calligraphy in the Styles of the Four Song Masters (Fang Su Huang Mi Cai xingshu 仿蘇黃米蔡行書) - 1998-114 - Princeton University Art Museum.jpg」 Dong Qichang / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w255/images/001.jpg",
+     "thumb": "books/cm-w255/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2000,
+     "height": 1055,
+     "rect": [
+      992,
+      66,
+      552,
+      932
+     ]
+    },
+    {
+     "file": "books/cm-w255/images/001.jpg",
+     "thumb": "books/cm-w255/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2000,
+     "height": 1055,
+     "rect": [
+      144,
+      64,
+      790,
+      952
+     ]
+    }
+   ]
+  }
+ ]
+}
